@@ -1,0 +1,2 @@
+# Test fixtures are compared byte for byte (MSA/CSV use CRLF): never convert line endings.
+tests/fixtures/** -text

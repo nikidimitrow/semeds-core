@@ -1,0 +1,19 @@
+[package]
+name = "semeds-core"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Readers and replay checks for open-format SEM-EDS exports (EMSA/MSA spectra, spectrum CSV, 8-bit TIFF, metadata.json)"
+readme = "README.md"
+# Not on crates.io (yet).
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+# float_roundtrip: metadata floats must parse bit-exactly (the MSA calibration is compared with ==).
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+
+[dev-dependencies]
+# Used only in tests, as a second decoder independent of src/tiff.rs.
+tiff = "0.9"

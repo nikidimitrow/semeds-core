@@ -1,0 +1,164 @@
+{
+  "generator": {
+    "license": "Apache-2.0",
+    "script": "tests/synthetic.rs",
+    "version": "1"
+  },
+  "image": {
+    "export": "image.tif",
+    "file": "synthetic",
+    "sha256": "3b10151c2146a46efbb8b1aa183dfef51ed9e987e8255cfc94257d36b46726aa",
+    "signal": "BSE"
+  },
+  "inputs_unchanged_after_run": true,
+  "note": "Synthetic test data: every value is made up; nothing here is a measurement.",
+  "outputs_sha256": {
+    "P001.csv": "bad3160af49043511b251ec47907ded0ad9f95e8d67a47aaa7bf9b884a3f45df",
+    "P001.msa": "26ecca22ab47da7c1b4d9fe49fbaff5e3b135659bb4fb3bf7e31950489d0ab0d",
+    "P002.csv": "88fd0350d8b55e2442982a485265c22531b226e47f20201f07ff98e68506726a",
+    "P002.msa": "3bf75a1a7c38ff204be15d12c3bef9fe014efd44eed8394172503eaaf54c5c74",
+    "P003.csv": "9be74846e6639ce23657de23f4e9a2cd9246533a77a212bc2fcb681daee50bcd",
+    "P003.msa": "d3569efb9e33bacbec67adb4566d61296654300a83c0753c91bae326cf372504",
+    "image.tif": "1eaf5bb573f87cf7585ddc86c95cefbc90e1b2eb198fd5794369e3d016c814ec"
+  },
+  "schema": "semeds-core synthetic fixture",
+  "spectra": {
+    "synthetic_001.SP3": {
+      "calibration": {
+        "CoefA_keV_per_channel": 0.04,
+        "CoefB_keV": 0.002
+      },
+      "exports": {
+        "csv": "P001.csv",
+        "msa": "P001.msa"
+      },
+      "jeol_identified_elements": {
+        "Pb": 82,
+        "S": 16
+      },
+      "jeol_quant_mass_pct": {
+        "Pb": 86.6,
+        "S": 13.4
+      },
+      "live_time_s": 50.0,
+      "num_channels": 256,
+      "point": "001",
+      "position": {
+        "position_mm": [
+          1.008,
+          -1.994
+        ],
+        "position_px": [
+          16.0,
+          12.0
+        ]
+      },
+      "raw_data": {
+        "count": 256,
+        "dtype": "int32 little-endian",
+        "sha256_of_bytes": "b2efcb021fde36a7b8388021ac2b44ab14de654987ad9fa94433d0bd299d8ac3",
+        "sum": 18522
+      },
+      "real_time_s": 62.5,
+      "voltage_kV": 15.0
+    },
+    "synthetic_002.SP3": {
+      "calibration": {
+        "CoefA_keV_per_channel": 0.04,
+        "CoefB_keV": 0.002
+      },
+      "exports": {
+        "csv": "P002.csv",
+        "msa": "P002.msa"
+      },
+      "jeol_identified_elements": {
+        "S": 16,
+        "Zn": 30
+      },
+      "jeol_quant_mass_pct": {
+        "S": 32.9,
+        "Zn": 67.1
+      },
+      "live_time_s": 50.0,
+      "num_channels": 256,
+      "point": "002",
+      "position": {
+        "position_mm": [
+          1.02,
+          -1.985
+        ],
+        "position_px": [
+          40.0,
+          30.0
+        ]
+      },
+      "raw_data": {
+        "count": 256,
+        "dtype": "int32 little-endian",
+        "sha256_of_bytes": "f5a1734d2f8be4b72df5620b1f4298e0727aede8981b68fb8bc2cdaf95b2a6e4",
+        "sum": 22708
+      },
+      "real_time_s": 62.5,
+      "voltage_kV": 15.0
+    },
+    "synthetic_003.SP3": {
+      "calibration": {
+        "CoefA_keV_per_channel": 0.04,
+        "CoefB_keV": 0.002
+      },
+      "exports": {
+        "csv": "P003.csv",
+        "msa": "P003.msa"
+      },
+      "jeol_identified_elements": {
+        "S": 16,
+        "Zn": 30
+      },
+      "jeol_quant_mass_pct": {
+        "S": 32.9,
+        "Zn": 67.1
+      },
+      "live_time_s": 50.0,
+      "num_channels": 256,
+      "point": "003",
+      "position": {
+        "position_mm": [
+          1.024,
+          -1.982
+        ],
+        "position_px": [
+          48.0,
+          36.0
+        ]
+      },
+      "raw_data": {
+        "count": 256,
+        "dtype": "int32 little-endian",
+        "sha256_of_bytes": "87fbffedeb1af3c7a2cbbfcb2583dcd97961c1c16a2066fba80a16456b083249",
+        "sum": 20804
+      },
+      "real_time_s": 62.5,
+      "voltage_kV": 15.0
+    }
+  },
+  "validation": [
+    {
+      "group": "synthetic",
+      "name": "fixture generated",
+      "status": "PASS"
+    }
+  ],
+  "view": {
+    "Volt_kV": 15.0,
+    "image_origin_mm": [
+      1.0,
+      -2.0
+    ],
+    "image_px": [
+      64,
+      48
+    ],
+    "um_per_px": 0.5,
+    "view": "synthetic"
+  }
+}
