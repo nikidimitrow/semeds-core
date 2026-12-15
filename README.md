@@ -7,8 +7,8 @@ License: Apache-2.0 (see `LICENSE`). Not on crates.io (`publish = false`).
 ## License boundary
 
 The proprietary JEOL Analysis Station files (`.asw`, `.SP3`, `.BMP`) are converted by a
-separate, isolated exporter (GPL-3.0-or-later, because it builds on rosettasciio;
-published separately). **The only interface between that exporter and this crate is
+separate, isolated exporter, [jeol-sp3-export](https://github.com/nikidimitrow/jeol-sp3-export)
+(GPL-3.0-or-later, because it builds on rosettasciio). **The only interface between that exporter and this crate is
 the set of files it writes.** This crate:
 
 * reads only `.msa`, `.csv`, `.tif` and `metadata.json`;
@@ -74,6 +74,8 @@ readers on synthetic files, and the Python-compatible number formatting.
 
 ## Related
 
+* [jeol-sp3-export](https://github.com/nikidimitrow/jeol-sp3-export): the exporter
+  that writes the files this crate reads (Python, GPL-3.0-or-later).
 * [The JEOL `.SP3` format, a rosettasciio pitfall and a checklist](https://huggingface.co/datasets/nikidimitrow/jeol-sp3-synthetic),
   with a synthetic `.SP3` file and its generator (Hugging Face, Apache-2.0).
 * [rosettasciio#501](https://github.com/hyperspy/rosettasciio/issues/501): the
