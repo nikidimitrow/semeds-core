@@ -29,7 +29,9 @@ the set of files it writes.** This crate:
 | `src/hash.rs` | SHA-256 helpers, int32-LE counts hash |
 | `src/checks.rs` | `replay()`: the checks, returning a `Report` |
 | `src/phase_classifier.rs` | pure-Rust inference for `geo-microanalysis/sem-eds-phase-classifier-v0.1` (`Msa` / `SpectrumCsv` → phase family + PCA-20 OOD score) |
+| `src/ood_nb.rs` | pure-Rust count-invariant `v0.2` Overdispersed-Poisson KL-NMF OOD detector + unexplained X-ray peak energy (`peak_energy_kev`), parity with `ood_detector_klnmf_nb_v0.2.onnx` |
 | `examples/classify_msa.rs` | CLI example: `cargo run --example classify_msa -- weights.json spectrum.msa` |
+| `examples/ood_nb_msa.rs` | CLI example: `cargo run --example ood_nb_msa -- ood_v02_weights.json spectrum.msa` |
 | `tests/synthetic.rs` | generator of a synthetic export and the replay tests on it |
 | `tests/fixtures/` | the synthetic export, committed as a readable example of the format |
 | `tests/session10.rs` | optional local regression test against a private JEOL session |
@@ -78,8 +80,8 @@ readers on synthetic files, and the Python-compatible number formatting.
 
 * [jeol-sp3-export](https://github.com/nikidimitrow/jeol-sp3-export): the exporter
   that writes the files this crate reads (Python, GPL-3.0-or-later).
-* [sem-eds-phase-classifier-v0.1](https://huggingface.co/geo-microanalysis/sem-eds-phase-classifier-v0.1) & [Interactive Demo](https://huggingface.co/spaces/geo-microanalysis/sem-eds-phase-demo):
-  Apache-2.0 264-bin phase-family classifier + PCA-20 OOD detector compatible with `src/phase_classifier.rs`.
+* [sem-eds-phase-classifier-v0.2](https://huggingface.co/geo-microanalysis/sem-eds-phase-classifier-v0.2) & [v0.1](https://huggingface.co/geo-microanalysis/sem-eds-phase-classifier-v0.1) & [Interactive Demo](https://huggingface.co/spaces/geo-microanalysis/sem-eds-phase-demo):
+  Apache-2.0 264-bin phase-family classifier + count-invariant `v0.2` Overdispersed-Poisson KL-NMF OOD detector (`src/ood_nb.rs`) and `v0.1` PCA-20 OOD (`src/phase_classifier.rs`).
 * [JEOL SEM-EDS Open Microanalysis Stack](https://huggingface.co/collections/geo-microanalysis/jeol-sem-eds-open-microanalysis-stack-6b261089240dc30859478e39)
   on Hugging Face.
 * [The JEOL `.SP3` format, a rosettasciio pitfall and a checklist](https://huggingface.co/datasets/nikidimitrow/jeol-sp3-synthetic),
