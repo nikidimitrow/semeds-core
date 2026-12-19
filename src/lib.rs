@@ -19,12 +19,14 @@
 //! * [`session`]: one exported session folder
 //! * [`hash`]: SHA-256 helpers
 //! * [`checks`]: the replay checks, returning a [`checks::Report`]
+//! * [`phase_classifier`]: pure-Rust geochemical phase-family classifier and PCA OOD detector
 
 pub mod checks;
 pub mod csv;
 pub mod hash;
 pub mod metadata;
 pub mod msa;
+pub mod phase_classifier;
 pub mod session;
 pub mod tiff;
 
